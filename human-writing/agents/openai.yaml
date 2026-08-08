@@ -1,4 +1,4 @@
 interface:
-  display_name: "活人感写作"
-  short_description: "写出有活人感、有中文韵律的现实文章、故事与其他作品"
-  default_prompt: "使用 $human-writing，把我的材料写成一篇有活人感和中文韵律的作品，现实部分站得住，虚构部分前后成立。"
+  display_name: "活人感寫作・台灣繁中版"
+  short_description: "寫出有材料、有判斷、有自然中文節奏的台灣繁體中文作品"
+  default_prompt: "使用 $human-writing，把我的材料寫成一篇自然的台灣繁體中文作品。現實內容要有可靠材料，虛構內容要前後成立，並保留具體說話者的判斷與節奏。"

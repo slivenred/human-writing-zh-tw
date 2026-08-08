@@ -1,116 +1,151 @@
 <p align="center">
-  <img src="./assets/readme-cover.svg" alt="活人感写作" width="100%">
+  <img src="./assets/readme-cover.svg" alt="活人感寫作・台灣繁中版" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/KKKKhazix/human-writing/releases/tag/v1.1.0"><img alt="Version 1.1.0" src="https://img.shields.io/badge/version-1.1.0-C4473A?style=flat-square"></a>
-  <a href="./LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-313131?style=flat-square"></a>
-  <a href="https://github.com/KKKKhazix/human-writing/releases/latest"><img alt="GitHub Release" src="https://img.shields.io/github/v/release/KKKKhazix/human-writing?style=flat-square&color=6B6258"></a>
+  <img alt="Version 1.1.0 zh-TW" src="https://img.shields.io/badge/version-1.1.0%20zh--TW-C4473A?style=flat-square">
+  <img alt="Locale zh-TW" src="https://img.shields.io/badge/locale-zh--TW-313131?style=flat-square">
+  <a href="./LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-6B6258?style=flat-square"></a>
+  <a href="https://github.com/KKKKhazix/human-writing"><img alt="Upstream human-writing" src="https://img.shields.io/badge/upstream-human--writing-A69784?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <a href="#快速安装">快速安装</a> ·
-  <a href="#它做什么">写作流程</a> ·
-  <a href="#仓库结构">仓库结构</a> ·
-  <a href="https://github.com/KKKKhazix/human-writing/issues">提交问题</a>
+  <a href="#快速安裝">快速安裝</a> ·
+  <a href="#它解決什麼">寫作流程</a> ·
+  <a href="#台灣繁中不是機械式簡轉繁">在地化原則</a> ·
+  <a href="#檢查工具">檢查工具</a> ·
+  <a href="#專案結構">專案結構</a>
 </p>
 
-> AI 写中文有个通病：读完觉得挺流畅，但说不出是谁写的。活人感写作想治的就是这件事。
+> 讓 AI 寫出的繁體中文，讀起來像一個真的知道自己在說什麼的人。
 
-让模型写出来的文章读起来像一个具体的人在说话——知道一些事，有判断，偶尔岔开一句，还能接回来。适用于知乎回答、公众号文章、博客、论坛帖、人物故事、科普、评测、小说、口播等大多数中文写作场景。
+AI 寫中文常有一個問題。句子看起來流暢，讀完卻說不出是誰寫的，也找不到真正支撐文章的材料。
 
-## 它做什么
+「活人感寫作」先檢查手上有沒有東西可寫，再處理說話位置、內容推進、中文節奏與改稿。它適合社群長文、論壇文章、部落格、電子報、專欄、人物故事、新聞與產業解讀、科普、教學、實測、小說、對白、旁白與演講稿。
 
-写作之前先解决一个前置问题：你手上有没有东西可写。
+這個 fork 以原始專案 [`KKKKhazix/human-writing`](https://github.com/KKKKhazix/human-writing) 1.1.0 為基礎，完整改寫為台灣繁體中文，並加入台灣用語檢查。它不是把簡體字批次轉換後就結束。
 
-现实题材，材料不够就去查，查不到就追问或者缩短篇幅，绝不拿车轱辘话凑字数。虚构题材可以自由创造人物和情节，但每个场景仍然要有目标、有动作、有变化。
+## 它解決什麼
 
-材料过关之后管三件事：
+寫作前先確認材料是否足夠。現實題材若缺少事實、數字、流程、原話或可靠案例，就先研究、詢問或縮短篇幅，不用抽象道理反覆換句話說來灌字數。虛構題材可以自由創作，但每個場景仍要有目標、行動、變化與結果。
 
-| 材料 | 推进 | 中文 |
+材料過關後，Skill 主要處理三件事。
+
+| 材料 | 推進 | 中文 |
 | :--- | :--- | :--- |
-| 现实写作核准事实、数字、引语和亲历。虚构写作检查人物、行动与因果。 | 每段都要带来新东西——新事实、新动作、新例子或新后果。写过的不重复。 | 白话打底，在意词序和停顿，清掉报告腔、模型腔和翻案句。 |
+| 現實內容核對事實、數字、引言與使用者親歷；虛構內容檢查人物、行動與因果。 | 每個段落都要加入新事實、新動作、新例子、新差異或新結果，不能原地打轉。 | 以自然白話為底，調整詞序、停頓與長短句，清除報告腔、模型腔與不自然的中國用語。 |
 
-初稿写完还有一道关。Skill 会逐段检查有没有在原地转圈，砍掉重复解释，调整长短句节奏，拦住冒号滥用、破折号、「不是……而是……」之类的翻案腔和常见 AI 黑话。检查脚本只管已经写明的硬规则，不替你决定风格。
+初稿完成後，再逐段檢查重複解釋、假深刻、裝飾性細節、過度整齊的排比、翻案腔、商業黑話、名詞化動詞與不合台灣習慣的詞彙。檢查腳本只負責找出可疑形狀，不替作者決定文體。
 
-## 快速安装
+## 快速安裝
 
-把下面这句话发给你的 Agent。
+把下面這句話交給支援 Agent Skills 的工具。
 
-```bash
-帮我安装这个skill：https://github.com/KKKKhazix/human-writing
+```text
+幫我安裝這個 Skill：https://github.com/slivenred/human-writing-zh-tw
 ```
 
-Agent 会读取仓库、找到 `human-writing`，完成安装。装好之后显示名为「活人感写作」。
+安裝完成後，Skill 名稱仍是 `human-writing`，顯示名稱為「活人感寫作・台灣繁中版」。
 
 <details>
-<summary><strong>Agent 不支持直接安装时</strong></summary>
+<summary><strong>工具不支援直接安裝時</strong></summary>
 
-从 [Releases](https://github.com/KKKKhazix/human-writing/releases/latest) 下载，或者把仓库里的 [`human-writing`](./human-writing) 文件夹完整复制到本机 Skills 目录。文件夹名保留 `human-writing`。
+下載這個 repository，將 [`human-writing`](./human-writing) 資料夾完整複製到 Agent 的 Skills 目錄。資料夾名稱請保留為 `human-writing`。
+
+常見位置如下。
 
 ```text
 ~/.agents/skills/human-writing/
+~/.claude/skills/human-writing/
 ```
 
 </details>
 
-装好之后这样用：
+安裝後可以這樣使用。
 
 ```text
-使用 $human-writing，把我的材料写成一篇有活人感和中文韵律的作品。
+使用 $human-writing，把以下材料整理成一篇自然的台灣繁體中文文章。保留我的判斷與語氣，不要寫成 AI 報告。
 ```
 
-## 1.1.0 改了什么
-
-1.0 用字符串禁令拦 AI 味——禁「不是……而是……」、禁冒号、禁一批黑话。有效，但模型会换一套字面继续做同样的事。「你以为……其实……」「回头才发现」和「不是A而是B」是同一个姿势，读者认的是姿势，不是字。
-
-1.1 把防线从字面挪到动作：禁的是「先给读者立一个他没有的误解，再推翻它」这件事本身，不管穿什么外衣。检测脚本也跟着升级，补了变形翻案句、AI 排比、抒情借喻的警告层，加了句长变异系数和连词密度的统计检查，同时把「不丢人」「打法」这类正常中文从误伤名单里捞出来。另外出了一个两千字的蒸馏版，ChatGPT、千问这类聊天窗口直接粘贴就能用。
-
-完整变更见 [CHANGELOG.md](./CHANGELOG.md)。
-
-## 仓库结构
-
-<details>
-<summary><strong>展开查看完整目录</strong></summary>
+也可以指定形式與限制。
 
 ```text
-human-writing/
-├── SKILL.md
-├── VERSION
+使用 $human-writing，將這些訪談筆記改寫成一篇 1,500 字左右的人物專訪。事實不足的地方不要補寫，語氣自然，不要替受訪者虛構心理活動。
+```
+
+## 台灣繁中不是機械式簡轉繁
+
+這個版本除了字形，也處理台灣讀者實際會感受到的差異。
+
+- 使用「使用者、部落格、影片、軟體、硬體、網路、螢幕、預設、資料夾、複製貼上、連結、帳號、登入、載入、儲存、設定、搜尋、程式碼、專案、品質」等台灣慣用詞。
+- 「資料」與「數據」依語境選擇，不把所有 `data` 機械翻成同一個詞。
+- 將「知乎回答、微信公眾號文章」等平台中心描述，改成問答文章、社群長文、論壇文章、部落格、電子報與專欄等較中性的形式。
+- 專有名詞、來源原題與直接引言不會為了統一字形而失真。需要翻譯時會清楚標示。
+- 不會為了證明「台灣化」而硬塞夜市、捷運、便利商店或台語口頭禪。語境自然比表面符號重要。
+
+## 檢查工具
+
+將成稿存成文字檔或 Markdown 後執行。
+
+```bash
+python3 human-writing/scripts/check_prose.py 稿件.md
+```
+
+檢查器會將破折號、提示性冒號、硬停詞、明確翻案句與絕對禁用黑話判定為失敗，並提醒句長過度一致、連接詞密度偏高、同構排比、名詞化句式、模型偏愛的抒情詞與台灣用語問題。
+
+台灣用語預設只提出提醒，避免誤傷專有名詞與直接引言。需要嚴格檢查時使用。
+
+```bash
+python3 human-writing/scripts/check_prose.py --strict-zh-tw 稿件.md
+```
+
+## 專案結構
+
+```text
+human-writing-zh-tw/
+├── README.md
+├── CHANGELOG.md
 ├── LICENSE
-├── agents/
-│   └── openai.yaml
-├── dist/
-│   └── human-writing-lite.md
-├── references/
-│   ├── forum-prose.md
-│   ├── reality.md
-│   ├── fiction.md
-│   ├── formats.md
-│   └── revision.md
-└── scripts/
-    └── check_prose.py
+├── UPSTREAM.md
+├── assets/
+│   └── readme-cover.svg
+├── human-writing/
+│   ├── SKILL.md
+│   ├── VERSION
+│   ├── LICENSE
+│   ├── agents/
+│   │   └── openai.yaml
+│   ├── dist/
+│   │   └── human-writing-lite.md
+│   ├── references/
+│   │   ├── forum-prose.md
+│   │   ├── reality.md
+│   │   ├── fiction.md
+│   │   ├── formats.md
+│   │   └── revision.md
+│   └── scripts/
+│       └── check_prose.py
+└── tests/
+    └── test_check_prose.py
 ```
 
-| 位置 | 干什么的 |
+| 位置 | 用途 |
 | :--- | :--- |
-| [`SKILL.md`](./human-writing/SKILL.md) | 入口。材料门槛、现实与虚构分流、写作流程、交付禁令，全在这一份里 |
-| [`forum-prose.md`](./human-writing/references/forum-prose.md) | 知乎、公众号、论坛长帖的写法，节奏和措辞的具体做法都在这里 |
-| [`reality.md`](./human-writing/references/reality.md) | 真人、历史、新闻、数据和个人经历的事实边界 |
-| [`fiction.md`](./human-writing/references/fiction.md) | 小说、故事、虚构散文和对白的创作规则 |
-| [`formats.md`](./human-writing/references/formats.md) | 短内容、口播、演讲、教程、评测等特殊形式 |
-| [`revision.md`](./human-writing/references/revision.md) | 初稿写完之后怎么改——逐遍检查清单 |
-| [`check_prose.py`](./human-writing/scripts/check_prose.py) | 检查成稿有没有踩到硬禁令 |
-| [`human-writing-lite.md`](./human-writing/dist/human-writing-lite.md) | 蒸馏版，两千字以内，聊天窗口直接粘贴用 |
+| [`SKILL.md`](./human-writing/SKILL.md) | 材料門檻、現實與虛構分流、寫作流程、台灣繁中規則與交付限制 |
+| [`forum-prose.md`](./human-writing/references/forum-prose.md) | 社群長文、論壇文章、部落格與專欄的說話位置、推進方式與中文節奏 |
+| [`reality.md`](./human-writing/references/reality.md) | 真人、歷史、新聞、資料、產品、商業內容與使用者親歷的事實邊界 |
+| [`fiction.md`](./human-writing/references/fiction.md) | 小說、故事、虛構散文、劇本與對白的創作規則 |
+| [`formats.md`](./human-writing/references/formats.md) | 問答、短文、電子報、教學、實測、Podcast、演講、劇本與詩歌等形式 |
+| [`revision.md`](./human-writing/references/revision.md) | 初稿完成後的八遍改稿流程 |
+| [`check_prose.py`](./human-writing/scripts/check_prose.py) | 寫作形狀與台灣繁中用語檢查器 |
+| [`human-writing-lite.md`](./human-writing/dist/human-writing-lite.md) | 可直接貼進 ChatGPT、Claude、Gemini 或 Codex 的精簡提示詞 |
 
-</details>
+## 上游與授權
 
-## 反馈
+本專案是 [`KKKKhazix/human-writing`](https://github.com/KKKKhazix/human-writing) 的台灣繁體中文衍生版本。核心方法、原始規則與專案架構來自上游專案；在地化版本保留原 MIT License，並於 [`UPSTREAM.md`](./UPSTREAM.md) 說明來源與修改範圍。
 
-MIT 协议开源。仓库只有原创规则和工具，没有第三方文章、训练语料或模型权重。
-
-碰到规则冲突、误报或者某个模型上表现不对，欢迎[提 Issue](https://github.com/KKKKhazix/human-writing/issues)。附上你的提示词、模型输出片段和你觉得应该是什么样，排查起来快很多。
+這套 Skill 的目標是提升寫作品質，不保證通過任何 AI 文字偵測器，也不應用來偽造個人經歷、來源或專業資格。
 
 <p align="center">
-  <sub>活人感写作 · Human Writing · 1.1.0</sub>
+  <sub>活人感寫作・台灣繁中版 · Human Writing zh-TW · upstream 1.1.0</sub>
 </p>
